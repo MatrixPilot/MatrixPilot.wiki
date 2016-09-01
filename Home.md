@@ -1,7 +1,7 @@
-# UAV Dev Board
+# MatrixPilot / UAV Dev Board
 ![https://dlnmh9ip6v2uc.cloudfront.net//images/products/1/1/7/0/3/11703-01a.jpg](https://dlnmh9ip6v2uc.cloudfront.net//images/products/1/1/7/0/3/11703-01a.jpg)
 
-The UAV Dev Board, originally designed by Bill Premerlani, is an IMU-based development platform for building controllers for Unmanned Aerial Vehicles.  This site hosts the development of UAV code that runs on this board, allowing it to stabilize an airplane, maintain altitude, and navigate to specific locations, or back to the launch site.
+The UAV Dev Board, originally designed by Bill Premerlani, is an IMU-based development platform for building controllers for Unmanned Aerial Vehicles.  This site hosts the development of the MatrixPIlot UAV code that runs on this board, allowing it to stabilize an airplane, maintain altitude, and navigate to specific locations, or back to the launch site.
 
 You can [buy a UAV Dev Board from Spark Fun](https://www.sparkfun.com/products/11703).
 
@@ -12,7 +12,7 @@ If you buy a UAV Dev Board, and are interested in hearing about upcoming changes
 There is a large amount of historical information about this project on the original community platform on the [DIY Drones site](http://diydrones.com/page/uav-devboard).
 
 
-## News!
+## Updates
 **Helical Turns Prototype Branch Ready For Beta Testing - Wed 3 June 2015**
 
 Bill Premerlani has researched and implemented new mathematics for controlling a plane. Helical Turns provides full "Fly By Wire" capability. The Maths is elegant and caters for any orientation. The new algorithm takes account of the required angle of attack and trim values with a feedforward mechanism that makes turns sharp and accurate for both normal and inverted flight.The intention is to merge Helical Turns into trunk (master) over the coming months.
