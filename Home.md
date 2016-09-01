@@ -1,11 +1,16 @@
 # MatrixPilot / UAV Dev Board
 ![https://dlnmh9ip6v2uc.cloudfront.net//images/products/1/1/7/0/3/11703-01a.jpg](https://dlnmh9ip6v2uc.cloudfront.net//images/products/1/1/7/0/3/11703-01a.jpg)
 
-The UAV Dev Board, originally designed by Bill Premerlani, is an IMU-based development platform for building controllers for Unmanned Aerial Vehicles.  This site hosts the development of the MatrixPIlot UAV code that runs on this board, allowing it to stabilize an airplane, maintain altitude, and navigate to specific locations, or back to the launch site.
+The UAV Dev Board, originally designed and open sourced by Bill Premerlani, is an IMU-based development platform for building controllers for Unmanned Aerial Vehicles.  This site hosts the development of the MatrixPIlot UAV code that runs on this board, allowing it to stabilize an airplane, maintain altitude, and navigate to specific locations, or back to the launch site.
 
 You can [buy a UAV Dev Board from Spark Fun](https://www.sparkfun.com/products/11703).
 
-You can also [buy an AUAV3 Dev Board from Nick Arsov](http://www.arsovtech.com).
+You can also buy an AUAV3 Dev Board from Nick Arsov: 
+[International Site](http://arsovtech.com/?p=1257).
+[USA Site](http://www.auav.co/product-p/auav3.htm)
+
+![http://cdn3.volusion.com/rowsw.vxmzg/v/vspfiles/photos/AUAV3-2T.jpg]
+(http://cdn3.volusion.com/rowsw.vxmzg/v/vspfiles/photos/AUAV3-2T.jpg)
 
 If you buy a UAV Dev Board, and are interested in hearing about upcoming changes, or want to participate in or influence future development, we strongly urge you to join the [UAV Dev Board Discussion List](http://groups.google.com/group/uavdevboard).
 
