@@ -54,6 +54,4 @@ It is intended for the do-it-yourselfer. By itself, it can be used to develop a 
 ## Related Projects and Sites
 
   * [Buy a UAV Dev Board from SparkFun](https://www.sparkfun.com/)
-  * [MediaTek GPS](http://store.diydrones.com/MediaTek_MT3329_GPS_10Hz_Adapter_Basic_p/mt3329-02.htm)
-  * [EM406 GPS](http://www.sparkfun.com/commerce/product_info.php?products_id=465)
   * [DIY Drones Community](http://diydrones.com/)
