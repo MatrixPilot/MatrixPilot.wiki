@@ -15,8 +15,6 @@
     * Added support for Nick Arsov's AUAV3 board
     * Improved cross-tracking performance
     * Improved navigation
-    * Lower power consumption by the dsPIC, due to sleeping while idle
-    * More details to come...
 
 ### What's New in MatrixPilot 3.3
   * New features:
