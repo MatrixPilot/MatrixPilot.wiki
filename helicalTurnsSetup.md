@@ -4,7 +4,12 @@ Initial author: William Premerlani, June 2015
 
 Edited for MatrixPilot 5.0 by Peter Hollands, September 2016
 
-The turn controls in MatrixPilot 5.0 are an improvement over previous versions of MatrixPilot turn controls in that it relaxes the approximation that the plane is nearly level. Instead, control is exact for the general case of a helical turn. The theory behind the new controls is described in the accompanying documents, HelicalTurnsPart1Conditions.pdf, HelicalTurnsPart2Controls.pdf and HelicalTurnsPart3AoA.pdf Control. It is a turn rate based control in which the required aircraft attitude needed to support a given turn rate and pitch attitude is computed from airspeed, the desired pitch attitude, and the desired turn rate. Feedback control maintains the attitude required for the turn. Feed forward control provides approximate control surface deflections needed to support the turn rate.
+The turn controls in MatrixPilot 5.0 are an improvement over previous versions of MatrixPilot turn controls in that it relaxes the approximation that the plane is nearly level. Instead, control is exact for the general case of a helical turn. The theory behind the new controls is described in the accompanying documents, 
+* HelicalTurnsPart1Conditions.pdf, 
+* HelicalTurnsPart2Controls.pdf and 
+* HelicalTurnsPart3AoA.pdf Control. 
+
+It is a turn rate based control in which the required aircraft attitude needed to support a given turn rate and pitch attitude is computed from airspeed, the desired pitch attitude, and the desired turn rate. Feedback control maintains the attitude required for the turn. Feed forward control provides approximate control surface deflections needed to support the turn rate.
 
 One major advantage of the new controls, and the prime motivation for developing them, is that there is no longer any constraint that the control gains must satisfy in order to prevent the controls from flipping the aircraft over into a spiral dive under certain conditions. Performance of the controls for delta wing is expected to be much better.
 
