@@ -38,10 +38,9 @@ Two entries using the UDB and MatrixPilot were in the winning 4 which were "tied
 
 
 ## Hardware Specifications
-The UDB5 (UAV Development Board version 5) comes populated with a dsPIC33FJ256 CPU, and the MPU-6000, a MEMS 3-axis gyroscope and 3-axis accelerometer. The on-board Invensense gyro has enough vibration tolerance to be used in RC heli applications.
+The UDB5 (UAV Development Board version 5) comes populated with a dsPIC33FJ256 CPU, and the MPU-6000, a MEMS 3-axis gyroscope and 3-axis accelerometer. 
 
-It is intended for the do-it-yourselfer. By itself, it can be used to develop a three axis IMU controller. With the addition of a GPS receiver, it can be used to develop a UAV controller for an RC car, plane, or boat.  All firmware versions are compatible with the [EM406 GPS](http://www.sparkfun.com/commerce/product_info.php?products_id=465).  The new MatrixPilot firmware can also use the [uBlox 5H GPS](http://store.diydrones.com/ProductDetails.asp?ProductCode=SPK-GPS-GS407), and the [MediaTek GPS](http://store.diydrones.com/MediaTek_MT3329_GPS_10Hz_Adapter_Basic_p/mt3329-02.htm), but the developers currently recommend using either the [EM406](http://www.sparkfun.com/commerce/product_info.php?products_id=465) or the [MediaTek](http://store.diydrones.com/MediaTek_MT3329_GPS_10Hz_Adapter_Basic_p/mt3329-02.htm).
-
+It is intended for the do-it-yourselfer. By itself, it can be used to develop a three axis IMU controller. With the addition of a GPS receiver, it can be used to develop a UAV controller for an RC car, plane, or boat.  All firmware versions are compatible with the [EM506](https://www.sparkfun.com/products/12751),[EM406 GPS](http://www.sparkfun.com/commerce/product_info.php?products_id=465).  The new MatrixPilot firmware can also use the [uBlox 5H GPS](http://store.diydrones.com/ProductDetails.asp?ProductCode=SPK-GPS-GS407), and the [MediaTek GPS](http://store.diydrones.com/MediaTek_MT3329_GPS_10Hz_Adapter_Basic_p/mt3329-02.htm), but the developers currently recommend using the [EM506](http://www.sparkfun.com/commerce/product_info.php?products_id=465).
 
 ## Already Have a UAV Dev Board?
   * [Join the uavdevboard google group to follow the latest development](http://groups.google.com/group/uavdevboard)
