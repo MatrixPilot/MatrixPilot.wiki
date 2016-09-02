@@ -2,10 +2,9 @@
 
 MatrixPilot is the latest firmware for the UAV Dev Board product line of autopilots. It is based on William Premerlani's MatrixNav and AileronAssist firmwares, adds many significant new features, and allows much more configurability, now optionally including file system based initialisation scripts.
 
-The code repository is located here: http://code.google.com/p/gentlenav/source/browse/#svn/trunk/MatrixPilot
+The code repository is located here: https://github.com/MatrixPilot/MatrixPilot
 
 You can also check out the [project status](ProjectStatus) to see what we've been up to.
-
 
 ## Supported Air Frames
 
