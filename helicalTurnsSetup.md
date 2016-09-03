@@ -4,7 +4,7 @@ Initial author: William Premerlani, June 2015
 
 Edited for MatrixPilot 5.0 by Peter Hollands, September 2016
 
-The turn controls in MatrixPilot 5.0 are an improvement over previous versions of MatrixPilot turn controls in that it relaxes the approximation that the plane is nearly level. Instead, control is exact for the general case of a helical turn. The theory behind the new controls is described in the accompanying documents, 
+The turn controls in MatrixPilot 5.0 are an improvement over previous versions of MatrixPilot turn controls in that it relaxes the approximation that the plane is nearly level. Instead, control is exact for the general case of a helical turn. The theory behind the new controls is described in the accompanying downloadable documents, 
 * [HelicalTurnsPart1Conditions.pdf](pdfs/HelicalTurnPart1Conditions.pdf) 
 * [HelicalTurnsPart2Controls.pdf] (pdfs/HelicalTurnPart2Controls.pdf)
 * [HelicalTurnsPart3AoA.pdf Control](pdfs/HelicalTurnPart3AoA.pdf)
