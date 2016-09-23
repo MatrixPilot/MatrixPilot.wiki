@@ -14,6 +14,7 @@ Here is a list of compatible and optional hardware that works with the UAVDevBoa
   * [Experimental Native MatrixPilot OSD](http://www.sparkfun.com/products/9168)
   * [XBees](http://www.sparkfun.com/search/results?term=xbee&what=products)
   * [Magnetometer](http://store.diydrones.com/HMC5843_Triple_Axis_Magnetometer_p/br-hmc5843-01.htm)
+  * [Barometer](https://www.sparkfun.com/products/11824)
   * [Remzibi OSD](http://www.happykillmore.com/Software/Faq.asp)
   * [microSD Memory Card Socket (for large filesystem support)](https://www.sparkfun.com/products/544)
 
