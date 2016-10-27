@@ -5,7 +5,7 @@
   * Easier for developers to participate: Project now hosted on github
   * Integration of IDE with git and github: MPLAB-X is now the supported IDE
   * Better testing of build options: New Travis based automatic test compiles.
-  * Mavlink Core routines refreshed from upstream, and up to date.
+  * Mavlink Core routines refreshed from upstream.
   * New AIRFRAME_GLIDER option provides support for complexing mixing. 
   * OSD support for UDB5 and AUAV3.
 
