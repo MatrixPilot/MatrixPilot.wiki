@@ -19,17 +19,6 @@ There is a large amount of historical information about this project on the orig
 
 Bill Premerlani has researched and implemented new mathematics for controlling a plane. Helical Turns provides full "Fly By Wire" capability. The Maths is elegant and caters for any orientation. The new algorithm takes account of the required angle of attack and trim values with a feedforward mechanism that makes turns sharp and accurate for both normal and inverted flight.The intention is to merge Helical Turns into trunk (master) over the coming months.
 
-**MatrixPilot 4.0 - Thursday, July 18, 2013**
-
-This release includes support for SparkFun's UDB4 and UDB5 boards, and Nick Arsov's AUAV3.  Other improvements include cleaner navigation, better cross-tracking, and lower power consumption.
-
-Note that starting with MatrixPilot 4.0, we no longer includes support for older UDB boards.  But fear not, there will continue to be MatrixPilot 3.x updates to backport important improvements to the older boards.
-
-
-**DIY Drones T3-2 Competition Success ! - Saturday, March 10th, 2012**
-
-Two entries using the UDB and MatrixPilot were in the winning 4 which were "tied" for the [the automatic takeoff and landing competition](http://diydrones.com/profiles/blogs/announcing-t3-2-round-two-the-autotakeoff-and-landing-round?id=705844%3ABlogPost%3A752867&page=2#comments). Congratulations to Phil Giacalone for a super automatic flight. In the previous competition for racing around a "figure of 8", Riccardo Kuebler came 2nd, and Phil Giacalone came 3rd. UDB MatrixPIlot took 5 of the top 12 places.
-
 
 **[More News...](News)**
 
