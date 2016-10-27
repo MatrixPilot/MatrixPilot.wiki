@@ -17,7 +17,7 @@ There is a large amount of historical information about this project on the orig
 ## News
 **MatrixPilot 5.0 Released - Thu 27, October, 2016**
 
-The Helical Turns flight control is now used in Fly By Wire and Autonomous flight. We have migrated our code from Sourceforge to Github. Microchip's MPLAB-X IDE is now the standard IDE for developing the firmware. The legacy MPLAB IDE is no longer supported. More details are available the [status page](ProjectStatus). A demonstration video is available at [this location](https://vimeo.com/185340178#t=0m9s). 
+The Helical Turns flight control is now used in Fly By Wire and Autonomous flight. We have migrated our code from Sourceforge to Github. Microchip's MPLAB-X IDE is now the standard IDE for developing the firmware. The legacy MPLAB IDE is no longer supported. More details are available the [status page](ProjectStatus). A demonstration video is available at [this location](https://vimeo.com/185340178#t=0m9s). The code is [here .](https://github.com/MatrixPilot/MatrixPilot/tree/MatrixPilot_5_0)
 
 **Helical Turns Prototype Branch Ready For Beta Testing - Wed 3 June 2015**
 
