@@ -4,7 +4,7 @@
   * Better flight control: Uses the Helical Turn flight control system.
   * Easier for developers to participate: Project now hosted on github
   * Integration of IDE with git and github: MPLAB-X is now the supported IDE
-  * Better testing of build options:[ New Travis based automatic test compiles.](https://travis-ci.org/MatrixPilot/MatrixPilot/builds/171039576)
+  * Better testing of build options:[ New Travis based automatic compiler verifies builds.](https://travis-ci.org/MatrixPilot/MatrixPilot/builds/171039576)
   * Mavlink Core routines refreshed from upstream.
   * New AIRFRAME_GLIDER option provides support for complexing mixing. 
   * OSD support for UDB5 and AUAV3.
