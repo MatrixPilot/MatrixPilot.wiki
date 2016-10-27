@@ -9,9 +9,6 @@ You can also buy an AUAV3 Dev Board from Nick Arsov:
 [International Site](http://arsovtech.com/?p=1257).
 [USA Site](http://www.auav.co/product-p/auav3.htm)
 
-![http://cdn3.volusion.com/rowsw.vxmzg/v/vspfiles/photos/AUAV3-2T.jpg]
-(http://cdn3.volusion.com/rowsw.vxmzg/v/vspfiles/photos/AUAV3-2T.jpg)
-
 If you buy a UAV Dev Board, and are interested in hearing about upcoming changes, or want to participate in or influence future development, we strongly urge you to join the [UAV Dev Board Discussion List](http://groups.google.com/group/uavdevboard).
 
 There is a large amount of historical information about this project on the original community platform on the [DIY Drones site](http://diydrones.com/page/uav-devboard).
