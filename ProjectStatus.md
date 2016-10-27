@@ -3,7 +3,7 @@
 ### What's changed in MatrixPilot 5.0
   * Better flight control: [Uses the Helical Turn flight control system.](https://github.com/phollands/MatrixPilot/wiki/helicalTurnsSetup)
   * Easier for developers to participate: Project now hosted on github
-  * Integration of IDE with git and github: MPLAB-X is now the supported IDE
+  * Integration of IDE with git and github: [MPLAB-X](http://www.microchip.com/mplab/mplab-x-ide) is now the supported IDE
   * Better testing of build options:[ New Travis based automatic compiler verifies builds.](https://travis-ci.org/MatrixPilot/MatrixPilot/builds/171039576)
   * Mavlink Core routines refreshed from upstream.
   * New AIRFRAME_GLIDER option provides support for complexing mixing. 
