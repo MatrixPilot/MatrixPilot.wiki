@@ -6,7 +6,7 @@
   * Integration of IDE with git and github: [MPLAB-X](http://www.microchip.com/mplab/mplab-x-ide) is now the supported IDE
   * Better testing of build options:[ New Travis based automatic compiler verifies builds.](https://travis-ci.org/MatrixPilot/MatrixPilot/builds/171039576)
   * Mavlink Core routines refreshed from upstream.
-  * New AIRFRAME_GLIDER option provides support for complexing mixing. 
+  * New [AIRFRAME_GLIDER](https://github.com/MatrixPilot/MatrixPilot/blob/master/Config/options.h#L65) provides support for [channel mixing](https://github.com/MatrixPilot/MatrixPilot/blob/master/Config/options_servo_mix.h#L26). 
   * OSD support for UDB5 and AUAV3.
 
 ### What's changed in MatrixPilot 4.1
