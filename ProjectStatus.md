@@ -1,5 +1,14 @@
 # Project Status
 
+### What's changed in MatrixPilot 5.0
+  * Better flight control: Uses the Helical Turn flight control system.
+  * Easier for developers to participate: Project now hosted on github
+  * Integration of IDE with git and github: MPLAB-X is now the supported IDE
+  * Better testing of build options: New Travis based automatic test compile system.
+  * Mavlink Core routines refreshed from upstream, and up to date.
+  * New AIRFRAME_GLIDER option provides support for complexing mixing. e.g. Crow air brakes.
+  * OSD support for UDB5 and AUAV3.
+
 ### What's changed in MatrixPilot 4.1
   * New makefile build system
   * New project generator python script
