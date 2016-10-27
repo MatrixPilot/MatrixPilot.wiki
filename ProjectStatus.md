@@ -1,7 +1,7 @@
 # Project Status
 
 ### What's changed in MatrixPilot 5.0
-  * Better flight control: Uses the Helical Turn flight control system.
+  * Better flight control: [Uses the Helical Turn flight control system.](https://github.com/phollands/MatrixPilot/wiki/helicalTurnsSetup)
   * Easier for developers to participate: Project now hosted on github
   * Integration of IDE with git and github: MPLAB-X is now the supported IDE
   * Better testing of build options:[ New Travis based automatic compiler verifies builds.](https://travis-ci.org/MatrixPilot/MatrixPilot/builds/171039576)
