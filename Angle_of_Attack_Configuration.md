@@ -21,7 +21,7 @@ It is worthwhile to note that if you plan to use the angle of attack model, you 
     #define YRATE_OFFSET   ( -8 )
     #define ZRATE_OFFSET   ( -141 )
 
-Detailed instructions for recording sensor offsets are given in the companion document, RecordingSensorOffsets.
+Detailed instructions for recording sensor offsets are given in the companion document, [[RecordingSensorOffsets | RecordingSensorOffsets]] .
 If you would rather not use custom offsets measured with the UDB out of the aircraft, the next best thing is to measure the offsets during power up, with the UDB in the aircraft. However, you should make every effort to level the UDB with respect to the earth. In other words, regardless of which mounting orientation option you are using, during power up recording of sensor offsets, one axis of the UDB should be parallel with earth vertical, and the other two should be in the earth horizontal plane.
 
 For best overall accuracy, the sensor offsets should be recorded for a level UDB. Not doing so is equivalent to accepting a slight misalignment between gyro and accelerometer axes, which generates small errors in nearly all of the estimation and control firmware. In other words, it is not possible to properly represent the relationships among UDB, earth, and aircraft by simply recording sensor offsets on power up. The proper approach is:
