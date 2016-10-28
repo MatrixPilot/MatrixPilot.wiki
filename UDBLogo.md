@@ -2,7 +2,7 @@
 
 Here's where I'll explain how to describe flight plans using the UDB's variant of the LOGO programming language.
 
-For now, the best documentation is the [flightplan-logo.h file iteslf](http://code.google.com/p/gentlenav/source/browse/trunk/MatrixPilot/flightplan-logo.h).
+For now, the best documentation is the [flightplan-logo.h file itself](https://github.com/phollands/MatrixPilot/blob/master/Config/flightplan-logo.h#L22).
 
 
 ## UDB Logo Editor
