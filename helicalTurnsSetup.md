@@ -41,4 +41,4 @@ While flying under fly-by-wire control, execute turns with the aileron channel i
 
 As of this writing, the new controls have been extensively flight tested on several standard airframes, both with elevator, ailerons and rudder and with elevator and rudder only. They have been only ground tested for delta wing and v-tail, so be careful with those airframe types.
 Post any questions that you have to the UDB user's group.
-Finally, another optional feature has been added to the turn controls: angle of attack and pitch trim modeling. This feature will generally improve overall pitch performance of the controls, especially for inverted flights. For more information, see the accompanying document describing the [[setup and operation of angle of attack modelling |Angle_of_Attack_Configuration.md]].
+Finally, another optional feature has been added to the turn controls: angle of attack and pitch trim modeling. This feature will generally improve overall pitch performance of the controls, especially for inverted flights. For more information, see the accompanying document describing the [[setup and operation of angle of attack modelling |Angle_of_Attack_Configuration]].
