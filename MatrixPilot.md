@@ -1,6 +1,6 @@
 # MatrixPilot: Overview
 
-MatrixPilot is the latest firmware for the UAV Dev Board product line of autopilots. It is based on William Premerlani's MatrixNav and AileronAssist firmwares, adds many significant new features, and allows much more configurability.
+MatrixPilot is a project and community, founded by William Permerlani, that allows ennthusiasts to create and experiment with world class autopilot algorithms.  It is licensed for re-use using the GPL V3 opensource license. 
 
 The code repository is located here: https://github.com/MatrixPilot/MatrixPilot
 
@@ -12,6 +12,7 @@ MatrixPilot can be used to control a wide variety of airframes:
   * **Standard Airplane**: Stabilize and navigate using elevator, and either ailerons, rudder, or both.  This is the Airframe type to use if you're upgrading from AileronAssist or MatrixNav.
   * **Delta Wing**: Similar to the **Standard Airplane**, but all control is performed through the 2 "elevon" control surfaces.
   * **V-Tail**: Similar to the **Standard Airplane**, but rudder and elevator channels are mixed for a V-Tail configuration.
+  * **Glider**: Provides access to channel mixing for the creation of features like Crow Brakes, and also provides speed control while gliding.
 
 
 ## More Radio Inputs and Servo Outputs
