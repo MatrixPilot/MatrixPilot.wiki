@@ -1,4 +1,5 @@
 **MatrixPilot 5.0.2 Released - Fri 3, March, 2017**
+
 This was primarily a bug fix release. The on board barometer and magnetometer of the AUAV3 now work correctly when operating on the same I2C bus. Static Magnetometer offsets allow the HMC5883L to work correctly. More details on the [status page](ProjectStatus). The code is available from [here.](https://github.com/MatrixPilot/MatrixPilot/tree/MatrixPilot_5_0_2)
 
 **MatrixPilot 5.0 Released - Thu 27, October, 2016**
