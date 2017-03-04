@@ -2,7 +2,7 @@
 
 ### What's changed in MatrixPilot 5.0.2
   * MatrixPilot now supports the use of the magnetometer and barometer together in the AUAV3
-  * A new feature called Static Offsets allow the HMC5883 magnetometer to be correctly calibrated. 
+  * A new feature called Static Offsets allows the HMC5883 magnetometer to be correctly calibrated. 
   * New OSD features; Conditional compilation of RSSI blinking feature and threshold configuration. Added #defines for enable/disable RSSI Blinking feature. RSSI signal will blink when the signal strength drops below a threshold.
   * Added code to make OSD_NUM_SATS flash when Satellites in View (SVS( is less than a configurable value
   * I2C2 clock made independent of cpu clock speed.
