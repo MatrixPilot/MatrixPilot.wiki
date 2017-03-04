@@ -149,16 +149,3 @@
     * Supports telemetry output in our own UAV Dev Board format.
     * Supports telemetry output using an Ardupilot Ground Station compatible format.
     * Supports NMEA output to a Remzibi OSD.
-
-
-## Future Roadmap
-
-As with all long term plans, these could change at any time, but here's where we're thinking we'll go in the near future.
-
-
-### Future Ideas
-
-  * Fully rotational based controls, using the complete theory proposed by Robert Mahoney.
-  * Real Helicopter and Quadcopter support.
-  * Barometric pressure sensor for more precise altitude control.
-  * ...
