@@ -15,13 +15,12 @@ There is a large amount of historical information about this project on the orig
 
 
 ## News
+**MatrixPilot 5.0.2 Released - Fri 3, March, 2017**
+This was primarily a bug fix release. The on board barometer and magnetometer of the AUAV3 now work correctly when operating on the same I2C bus. Static Magnetometer offsets allow the HMC5883L to work correctly. More details on the [status page](ProjectStatus). The code is available from [here.](https://github.com/MatrixPilot/MatrixPilot/tree/MatrixPilot_5_0_2)
+
 **MatrixPilot 5.0 Released - Thu 27, October, 2016**
 
 The Helical Turns flight control is now used in Fly By Wire and Autonomous flight. We have migrated our code from Sourceforge to Github. Microchip's MPLAB-X IDE is now the standard IDE for developing the firmware. The legacy MPLAB IDE is no longer supported. More details are available the [status page](ProjectStatus). A demonstration video is available at [this location](https://vimeo.com/185340178#t=0m9s). The code is [here .](https://github.com/MatrixPilot/MatrixPilot/tree/MatrixPilot_5_0)
-
-**Helical Turns Prototype Branch Ready For Beta Testing - Wed 3 June 2015**
-
-Bill Premerlani has researched and implemented new mathematics for controlling a plane. Helical Turns provides full "Fly By Wire" capability. The Maths is elegant and caters for any orientation. The new algorithm takes account of the required angle of attack and trim values with a feedforward mechanism that makes turns sharp and accurate for both normal and inverted flight.The intention is to merge Helical Turns into trunk (master) over the coming months.
 
 **[More News...](News)**
 
