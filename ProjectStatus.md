@@ -1,5 +1,23 @@
 # Project Status
 
+### What's changed in MatrixPilot 5.0.2
+  * MatrixPilot now supports the use of the magnetometer and barometer together in the AUAV3
+  * A new feature called Static Offsets allow the HMC5883 magnetometer to be correctly calibrated. 
+  * New OSD features; Conditional compilation of RSSI blinking feature and threshold configuration. Added #defines for enable/disable RSSI Blinking feature. RSSI signal will blink when the signal strength drops below a threshold.
+  * Added code to make OSD_NUM_SATS flash when Satellites in View (SVS( is less than a configurable value
+  * I2C2 clock made independent of cpu clock speed.
+  * Barometer now returns correct pressure. Note: uses must be careful to shield the BMP180 from sunlight.
+  * New feature TEST_INTERRUPT_PRIORITY_TIMINGS allows Interrupt Priority Levels and their timings to be viewed on the servo output pins with an 8 channel logic analyser.
+  * IDE project generator updated for MPLAB-X projects to be correctly made.
+  * Flight analyser now shows all variables relating to speed consistently in meters / second.
+  * long_scale() math library had a bug fixed. It now returns the bottom 2 bits of it's returned value. This improved cross tracking, and the calculation of locationErrorEarth.
+  * Flight analyser: added new column to show GPS AO (GPS Height Above Origin) in csv the file.
+  * Ublox GPS dynamic model is now configured automatically to "Airborne < 4g" rather than the previous "Automotive" model. This will improve the dynamics of GPS altitude when diving or climbing fast for users of Ublox GPS units.
+  * A slew of potential bugs fixed using the Coverity static scan system. Look for Coverity in the commits logs for further details.
+  * Flight Analyser now populates the locationErrorEarth columns (LEX,LEY,LEZ) when using mavlink.
+  * More test build configuration have been added to the Travis build system that is used by developers when they submit pull requests. This helps us developers to catch build issues from new commits to the code.
+  * HILSIM compilations improved.
+
 ### What's changed in MatrixPilot 5.0
   * Better flight control: [Uses the Helical Turn flight control system.](https://github.com/phollands/MatrixPilot/wiki/helicalTurnsSetup)
   * Easier for developers to participate: Project now hosted on github
