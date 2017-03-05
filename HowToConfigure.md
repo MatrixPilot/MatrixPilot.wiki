@@ -2,8 +2,6 @@
 
 To configure MatrixPilot to work for your plane, you'll need to edit your options.h file.  This page describes all the settings in that file, as of MatrixPilot 4.0.
 
-Also, a block diagram of the controls is available [here](http://gentlenav.googlecode.com/files/MatrixPilot%20Block%20Diagrams.pdf), courtesy of Paul Bizard.
-
 Also available are older versions for [MatrixPilot 2.0](HowToConfigureMP20), [MatrixPilot 2.5](HowToConfigureMP25), [MatrixPilot 3.0](HowToConfigureMP30), and [MatrixPilot 3.3](HowToConfigureMP33).
 
 To set up Waypoints, see the WayPoints wiki page.
@@ -49,7 +47,7 @@ Then choose your airframe type: Standard, V-Tail, or Delta Wing.
 ```
 
 
-And choose which GPS you're using.  Currently we support the [EM-406A and EM506](http://www.sparkfun.com/commerce/product_info.php?products_id=465), UBlox M8N GPS units. The latter Ublox units now support multiple Global Navigation Satellite Systems (GNSS) such as GPS (America) Glonass (Russia) and Galileo (Europe), and as a result has good precision. It's dynamics filter model is setup automatically by MatrixPilot for an air born scenario. The MTEK GPS and NMEA general units have been used in the past, but this will introduce a large amount of variability into the accuracy of the IMU which is more tested and tuned for the above units.
+And choose which GPS you're using.  Currently we support the EM-406A, EM506, and UBlox M8N GPS units. The latter Ublox units now support multiple Global Navigation Satellite Systems (GNSS) such as GPS (America) Glonass (Russia) and Galileo (Europe) simultaneously, and as a result have good precision. The Ublox dynamics filter model is setup automatically by MatrixPilot for an air born scenario. The MTEK GPS and NMEA general units have been used in the past, but this will introduce a large amount of variability into the accuracy of the IMU which is more tested and tuned for the above units.
 
 ```
 // Set this value to your GPS type.  (Set to GPS_STD, GPS_UBX_2HZ, GPS_UBX_4HZ, GPS_MTEK, or GPS_NMEA)
