@@ -49,7 +49,7 @@ Then choose your airframe type: Standard, V-Tail, or Delta Wing.
 ```
 
 
-And choose which GPS you're using.  Currently we support the [EM-406A](http://www.sparkfun.com/commerce/product_info.php?products_id=465), [UBlox GS407](http://store.diydrones.com/ProductDetails.asp?ProductCode=SPK-GPS-GS407), [MediaTek](http://store.diydrones.com/MediaTek_MT3329_GPS_10Hz_Adapter_Basic_p/mt3329-02.htm), and many generic NMEA capable GPS units.  (Some of us are finding we get worse accuracy when using the UBlox.)
+And choose which GPS you're using.  Currently we support the [EM-406A and EM506](http://www.sparkfun.com/commerce/product_info.php?products_id=465), UBlox M8N GPS units. The latter Ublox units now support multiple Global Navigation Satellite Systems (GNSS) such as GPS (America) Glonass (Russia) and Galileo (Europe), and as a result has good precision. It's dynamics filter model is setup automatically by MatrixPilot for an air born scenario. The MTEK GPS and NMEA general units have been used in the past, but this will introduce a large amount of variability into the accuracy of the IMU which is more tested and tuned for the above units.
 
 ```
 // Set this value to your GPS type.  (Set to GPS_STD, GPS_UBX_2HZ, GPS_UBX_4HZ, GPS_MTEK, or GPS_NMEA)
