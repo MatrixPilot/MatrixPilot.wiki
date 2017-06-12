@@ -4,12 +4,12 @@ Before reading this section, you should browse the [main mavlink website](http:/
 
 This section provides an overview of how MAVLink has been implemented in MatrixPilot. There are two primary parts:-
 
-  * [MAVLink.c](http://code.google.com/p/gentlenav/source/browse/trunk/MatrixPilot/MAVLink.c#22) which replaces telemetry.c when MAVLink is selected in options.h
+  * [MAVLink.c](https://github.com/MatrixPilot/MatrixPilot/blob/master/MatrixPilot/MAVLink.c#L22) which replaces telemetry.c when MAVLink is selected in options.h
   * [MAVLink header files](http://code.google.com/p/gentlenav/source/browse/#svn%2Ftrunk%2FMAVLink%2Finclude%2Fcommon) which contain encoding and decoding subroutines.
 
 # Sending MAVLink Messages
 
-The main routine for sending MAVLink messages is called [mavlink\_output\_40hz()](http://code.google.com/p/gentlenav/source/browse/trunk/MatrixPilot/MAVLink.c#728) . The routine is called 40 times per second from function [dcm\_heartbeat\_callback()](http://code.google.com/p/gentlenav/source/browse/trunk/MatrixPilot/servoPrepare.c#110) found within source file servoPrepare.c .
+The main routine for sending MAVLink messages is called [mavlink\_output\_40hz()](https://github.com/MatrixPilot/MatrixPilot/blob/master/MatrixPilot/MAVLink.c#L756) . The routine is called 40 times per second from function [dcm\_heartbeat\_callback()](https://github.com/MatrixPilot/MatrixPilot/blob/master/MatrixPilot/servoPrepare.c#L118) found within source file servoPrepare.c .
 
 mavlink\_output\_40Hz() simply prepares data for encoding into a number of different MAVLink message packets. These messages have a variety of datastream rates (e.g. some are sent at 8hz, and some sent at 1Hz etc). And the messages are staggered where possible over 1 second, so that the communications channel is not overloaded.
 
