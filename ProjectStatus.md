@@ -6,7 +6,7 @@
   * New OSD features; Conditional compilation of RSSI blinking feature and threshold configuration. Added #defines for enable/disable RSSI Blinking feature. RSSI signal will blink when the signal strength drops below a threshold.
   * Added code to make OSD_NUM_SATS flash when Satellites in View (SVS( is less than a configurable value
   * I2C2 clock made independent of cpu clock speed.
-  * Barometer now returns correct pressure. Note: uses must be careful to shield the BMP180 from sunlight.
+  * Barometer now returns correct pressure. Note: users must be careful to shield the BMP180 from sunlight.
   * New feature TEST_INTERRUPT_PRIORITY_TIMINGS allows Interrupt Priority Levels and their timings to be viewed on the servo output pins with an 8 channel logic analyser.
   * IDE project generator updated for MPLAB-X projects to be correctly made.
   * Flight analyser now shows all variables relating to speed consistently in meters / second.
