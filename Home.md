@@ -5,7 +5,9 @@ The UAV Dev Board, originally designed and open sourced by Bill Premerlani, is a
 
 The [UAV Dev Board from Spark Fun](https://www.sparkfun.com/products/11703) has been retired. The UDB5 is an open source hardware design, and some members of the group are fabricating new boards using [MacroFab](https://macrofab.com/).
 
-You can still buy an AUAV3 Dev Board from Nick Arsov: 
+* You can now buy a UDB5mini board (a UDB5-compatible board with a smaller footprint than the original, designed by Ben Levitt) from [Octopilot Electronics](https://octopilot.com/).
+
+* You can still buy an AUAV3 Dev Board from Nick Arsov: 
 [International Site](http://arsovtech.com/?p=1257).
 [USA Site](http://www.auav.co/product-p/auav3.htm)
 
